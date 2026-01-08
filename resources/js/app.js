@@ -3,7 +3,7 @@ import './bootstrap';
 import '../css/app.css'
 
 document.addEventListener('DOMContentLoaded', function () {
-    // Popup toggle
+
     const tip = document.getElementById('passwort-hint');
     const popup = document.getElementById('popup-window');
 
@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // Success alert fade-out
+
     const alert = document.getElementById('success-alert');
 
     if (alert) {
