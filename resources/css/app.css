@@ -1,0 +1,35 @@
+.tip {
+    border: 1px solid #ff0000;
+    width: 20px;
+    border-radius: 50%;
+}
+
+.popup {
+    border: 1px solid #000000;
+    width: 40%;
+    border-radius: 10%;
+}
+
+.popup ul li {
+    list-style: none;
+}
+
+.password-regeln {
+    position: absolute;
+    opacity: 0.1;
+}
+
+.popup {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease, padding 0.5s ease;
+    padding: 0 1rem; /* horizontal padding */
+}
+
+.popup.show {
+    max-height: 500px; /* enough to fit your content */
+    opacity: 1;
+    padding: 1rem; /* restore vertical padding */
+}
+
